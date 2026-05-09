@@ -1,0 +1,98 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: #111827;
+}
+header{
+    background-color: #111827;
+    height: 120px;
+    margin-bottom: 15px;
+    
+    border-bottom: 2px solid #2563eb;;
+    
+}
+
+.logo-area{
+    display: flex;
+    font-size: 15;
+    color: white;
+    height: 50%;
+}
+
+.logo-area h1{
+    font-size: 25px;
+    padding: 15px;
+}
+
+.logo-area img{
+    height: 100%;
+}
+
+.menu{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    transition: .5s;
+}
+
+.menu a:hover{
+    color: #2563eb;
+}
+
+.sessao{
+    padding: 0 100px;
+    border: 1px red solid;
+
+}
+.sessao h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #5da1f5;
+}
+
+.sessao p{
+    padding: 0 100px;
+    text-align: justify;
+    font-size: 17px;
+    padding-bottom: 1%;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.sessao img {
+    display: block;
+    margin: 25px auto;
+    height: 150px;
+    border-radius: 12px;
+}
+
+.sessao h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: #5da1f5;
+}
+
+.sessao li{
+    margin: 0 100px;
+    text-align: justify;
+    font-size: 17px;
+    padding-bottom: 1%;
+    color: white;
+}
+
+
+
