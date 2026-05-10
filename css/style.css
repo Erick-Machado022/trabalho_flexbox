@@ -1,4 +1,5 @@
 *{
+    scroll-behavior: smooth;
     font-family: 'Poppins', sans-serif;
     margin:0;
     padding: 0;
@@ -8,25 +9,28 @@
 body{
     background-color: #111827;
 }
+
+/*CABECALHO*/
 header{
     background-color: #111827;
     height: 120px;
     margin-bottom: 15px;
     
-    border-bottom: 2px solid #2563eb;;
+    border-bottom: 2px solid #2563eb;
     
 }
 
 .logo-area{
     display: flex;
-    font-size: 15;
     color: white;
     height: 50%;
 }
 
 .logo-area h1{
-    font-size: 25px;
+    font-size: 130%;
     padding: 15px;
+    padding-bottom: 25px;
+    
 }
 
 .logo-area img{
@@ -53,9 +57,10 @@ header{
     color: #2563eb;
 }
 
+/*Main textos e imagens*/
+
 .sessao{
-    padding: 0 100px;
-    border: 1px red solid;
+    padding: 0 5%;
 
 }
 .sessao h2 {
@@ -65,7 +70,8 @@ header{
 }
 
 .sessao p{
-    padding: 0 100px;
+    padding: 0 5%;
+    max-width: 900px;
     text-align: justify;
     font-size: 17px;
     padding-bottom: 1%;
@@ -76,14 +82,23 @@ header{
 .sessao img {
     display: block;
     margin: 25px auto;
-    height: 150px;
+    width: 100%;
+    max-width: 500px;
+
     border-radius: 12px;
+
+    margin: 25px auto;
 }
 
 .sessao h3 {
     font-size: 1.3rem;
     margin-bottom: 20px;
     color: #5da1f5;
+}
+
+.sessao ul{
+    max-width: 900px;
+    color: white;
 }
 
 .sessao li{
@@ -94,5 +109,64 @@ header{
     color: white;
 }
 
+.voltar-topo {
+    display: inline-block;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    text-decoration: none;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+.voltar-topo:hover{
+    background-color: #1d4ed8;
+}
+
+
+
+
+/*GALERIA*/
+
+.galeria{
+    gap: 3%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.galeria img{
+    width: 250px;
+    height: 180px;
+    transition: .4s;
+}
+
+.galeria img:hover{
+    scale: calc(1.1);
+}
+
+
+
+
+/*FOOTER*/
+
+footer{
+
+    border-top: 2px solid #2563eb;
+    padding: 3%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.referencias{
+    margin-top: 15px;
+}
 
 
