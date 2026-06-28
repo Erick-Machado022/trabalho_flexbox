@@ -1,3 +1,19 @@
+/*VARIAVEIS*/
+
+:root{
+
+    /* Cores */
+
+    --cor-fundo: #111827;
+    --cor-primaria: #2563eb;
+    --cor-primaria-hover: #1d4ed8;
+    --cor-secundaria: #5da1f5;
+    --cor-texto: #ffffff;
+    --cor-input: #f8fafc;
+    --cor-borda: #2563eb;
+
+}
+
 *{
     scroll-behavior: smooth;
     font-family: 'Poppins', sans-serif;
@@ -7,22 +23,22 @@
     
 }
 body{
-    background-color: #111827;
+    background-color: var(--cor-fundo);
 }
 
 /*CABECALHO*/
 header{
-    background-color: #111827;
+    
     height: 120px;
     margin-bottom: 15px;
     
-    border-bottom: 2px solid #2563eb;
+    border-bottom: 2px solid var(--cor-borda);
     
 }
 
 .logo-area{
     display: flex;
-    color: white;
+    color: var(--cor-texto);
     height: 50%;
 }
 
@@ -49,12 +65,12 @@ header{
 
 .menu a{
     text-decoration: none;
-    color: white;
+    color: var(--cor-texto);
     transition: .5s;
 }
 
 .menu a:hover{
-    color: #2563eb;
+    color: var(--cor-primaria);
 }
 
 /*Main textos e imagens*/
@@ -66,7 +82,7 @@ header{
 .sessao h2 {
     font-size: 2.2rem;
     margin-bottom: 20px;
-    color: #5da1f5;
+    color:  var(--cor-secundaria);
 }
 
 .sessao p{
@@ -75,7 +91,7 @@ header{
     text-align: justify;
     font-size: 17px;
     padding-bottom: 1%;
-    color: white;
+    color: var(--cor-texto);
     margin-bottom: 25px;
 }
 
@@ -93,12 +109,12 @@ header{
 .sessao h3 {
     font-size: 1.3rem;
     margin-bottom: 20px;
-    color: #5da1f5;
+    color:  var(--cor-secundaria);
 }
 
 .sessao ul{
     max-width: 900px;
-    color: white;
+    color: var(--cor-texto);
 }
 
 .sessao li{
@@ -106,7 +122,7 @@ header{
     text-align: justify;
     font-size: 17px;
     padding-bottom: 1%;
-    color: white;
+    color: var(--cor-texto);
 }
 
 .voltar-topo {
@@ -114,8 +130,8 @@ header{
     margin-bottom: 30px;
     margin-top: 30px;
     text-decoration: none;
-    background-color: #2563eb;
-    color: white;
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto);
     padding: 12px 20px;
     border-radius: 8px;
     transition: 0.3s;
@@ -123,7 +139,7 @@ header{
 
 
 .voltar-topo:hover{
-    background-color: #1d4ed8;
+    background-color:  var(--cor-primaria-hover);
 }
 
 
@@ -149,20 +165,285 @@ header{
 }
 
 
+/*======================
+FORMULÁRIO
+======================*/
+
+.container-formulario{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+    margin-top:40px;
+
+}
+
+.imagem-formulario img{
+
+    width:100%;
+    border-radius:15px;
+    display:block;
+    object-fit:cover;
+
+}
+
+fieldset{
+
+    border:2px solid var(--cor-primaria);
+    padding:25px;
+    border-radius:12px;
+
+}
+
+legend{
+
+    color: var(--cor-secundaria);
+    font-size:1.2rem;
+    font-weight:bold;
+    padding:0 10px;
+
+}
+
+.grid-form{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+
+}
+
+.campo{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.campo label{
+
+    color:var(--cor-texto);
+    margin-bottom:8px;
+
+}
+
+.campo input,
+.campo select,
+.campo textarea{
+
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+
+}
+
+.campo textarea{
+
+    resize:vertical;
+
+}
+
+.campo-inteiro{
+
+    grid-column:1 / 3;
+
+}
+
+.radio-group{
+
+    display:flex;
+    gap:20px;
+    color:var(--cor-texto);
+    align-items:center;
+    margin-top:10px;
+
+}
+
+button{
+
+    background:var(--cor-primaria);
+    color:var(--cor-texto);
+    border:none;
+    padding:14px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background: var(--cor-primaria-hover);
+
+}
+
+/*======================
+RESPONSIVIDADE
+======================*/
+
+@media(max-width:768px){
+
+.container-formulario{
+
+    grid-template-columns:1fr;
+
+}
+
+.grid-form{
+
+    grid-template-columns:1fr;
+
+}
+
+.campo-inteiro{
+
+    grid-column:auto;
+
+}
+
+}
+
+
+/*======================
+PAINEL DE FOTOS
+======================*/
+
+.painel-fotos{
+
+    width:70%;
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    grid-auto-rows:220px;
+
+    gap:15px;
+
+}
+
+.foto{
+
+    border-radius:12px;
+
+    background-repeat:no-repeat;
+
+    background-position:center;
+
+    background-size:cover;
+
+    transition:.3s;
+
+}
+
+.foto:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* Layout */
+
+.foto1{
+
+    grid-column:span 2;
+    grid-row:span 2;
+
+    background-image:url("../img/hacker_trabalhando.png");
+
+}
+
+.foto2{
+
+    grid-column:span 2;
+    grid-row:span 2;
+    background-image:url("../img/firewall_grid.png");
+
+}
+
+.foto3{
+
+    grid-column:span 2;
+    grid-row:span 1;
+
+    background-image:url("../img/datacenter.png");
+
+}
+
+.foto4{
+
+    grid-column:span 2;
+
+    background-image:url("../img/cadeado_digital.png");
+
+}
+
+.foto5{
+
+    grid-column: span 4;
+    grid-row:span 1;
+    background-image:url("../img/servidores.png");
+
+}
+
+/*======================
+RESPONSIVO
+======================*/
+
+@media(max-width:900px){
+
+.painel-fotos{
+
+    width:100%;
+
+    grid-template-columns:repeat(2,1fr);
+
+    grid-auto-rows:180px;
+
+}
+
+.foto1,
+.foto2,
+.foto3,
+.foto4,
+.foto5{
+
+    grid-column:auto;
+    grid-row:auto;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.painel-fotos{
+
+    grid-template-columns:1fr;
+
+    grid-auto-rows:220px;
+
+}
+
+}
+
 
 
 /*FOOTER*/
 
 footer{
 
-    border-top: 2px solid #2563eb;
+    border-top: 2px solid var(--cor-borda);
     padding: 3%;
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    color: white;
+    color: var(--cor-texto);
 }
 
 .referencias{
